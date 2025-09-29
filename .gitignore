@@ -1,0 +1,38 @@
+################################################################################
+# .gitignore for iOS / Xcode projects
+# 
+# This file is designed to be:
+# - Beginner-friendly (explains what each rule is for)
+# - Future-proof (covers common tools & package managers)
+#
+# Quick Navigation:
+#   1. macOS system files
+#   2. Xcode project settings
+#   3. Build products
+################################################################################
+
+### 1. macOS system files ######################################################
+
+.DS_Store
+# .DS_Store = "Desktop Services Store". Created by Finder in *every folder* you open.
+# It remembers folder view settings (icon positions, list vs grid, background image, etc.)
+# It's personal to your computer, not project-specific → ignore it.
+
+
+### 2. Xcode project settings ##################################################
+
+xcuserdata/
+# Inside YourProject.xcodeproj/project.xcworkspace/
+# Stores user-specific settings like breakpoints, window layout, UI state.
+# These are personal and change frequently → ignore them.
+
+### 3. Build products ##########################################################
+
+build/
+# By default, the `xcodebuild` command-line tool outputs build products (compiled files, object code, etc.) 
+# to YourProject/build/, unless the BUILD_DIR environment variable is set manually. In other words, if you 
+# use `xcodebuild` from the command line (without setting BUILD_DIR), build products are placed in a build/
+# folder in your project directory. We want to ignore everything that ends up in the build/ folder.
+
+# Note: Xcode GUI builds put build products in ~/Library/Developer/Xcode/DerivedData. This is outside of your
+# project directory, and so does not need to be ignored.
